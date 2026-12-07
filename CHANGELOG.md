@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.2](https://github.com/RockefellerArchiveCenter/born_digital_trigger/compare/v1.0.1...v1.0.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([d327cb6](https://github.com/RockefellerArchiveCenter/born_digital_trigger/commit/d327cb699b83540a4e8cdeaf226955e08842f752))
+* **deps:** Scheduled dependency updates ([d327cb6](https://github.com/RockefellerArchiveCenter/born_digital_trigger/commit/d327cb699b83540a4e8cdeaf226955e08842f752))
+* **deps:** Scheduled dependency updates ([e07d7a8](https://github.com/RockefellerArchiveCenter/born_digital_trigger/commit/e07d7a8d3bcfe24d72acd6aee08c8d2e8151eb4d))
+* **deps:** Scheduled dependency updates ([e07d7a8](https://github.com/RockefellerArchiveCenter/born_digital_trigger/commit/e07d7a8d3bcfe24d72acd6aee08c8d2e8151eb4d))
+* **deps:** Scheduled dependency updates ([59e15ac](https://github.com/RockefellerArchiveCenter/born_digital_trigger/commit/59e15acbd4616ec072c29558615cd2bcf224c41d))
+
 ## [1.0.1](https://github.com/RockefellerArchiveCenter/born_digital_trigger/compare/v1.0.0...v1.0.1) (2026-11-19)
 
 
